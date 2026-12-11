@@ -1,0 +1,41 @@
+{
+  "q0": {
+    "0__": { "tape1": { "write": "0", "direction": "R" }, "tape2": { "write": "_", "direction": "S" }, "tape3": { "write": "_", "direction": "S" }, "transition": "q0" },
+    "1__": { "tape1": { "write": "1", "direction": "R" }, "tape2": { "write": "_", "direction": "S" }, "tape3": { "write": "0", "direction": "L" }, "transition": "q1" }
+  },
+  "q1": {
+    "x__": { "tape1": { "write": "x", "direction": "R" }, "tape2": { "write": "_", "direction": "S" }, "tape3": { "write": "_", "direction": "S" }, "transition": "q1" },
+    "0__": { "tape1": { "write": "x", "direction": "S" }, "tape2": { "write": "_", "direction": "S" }, "tape3": { "write": "_", "direction": "R" }, "transition": "q2" },
+    "___": { "tape1": { "write": "_", "direction": "S" }, "tape2": { "write": "_", "direction": "S" }, "tape3": { "write": "_", "direction": "R" }, "transition": "qf" }
+  },
+  "q2": {
+    "x_0": { "tape1": { "write": "x", "direction": "S" }, "tape2": { "write": "0", "direction": "R" }, "tape3": { "write": "_", "direction": "R" }, "transition": "q2" },
+    "x__": { "tape1": { "write": "x", "direction": "S" }, "tape2": { "write": "_", "direction": "L" }, "tape3": { "write": "_", "direction": "L" }, "transition": "q3" }
+  },
+  "q3": {
+    "x0_": { "tape1": { "write": "x", "direction": "S" }, "tape2": { "write": "0", "direction": "L" }, "tape3": { "write": "_", "direction": "L" }, "transition": "q3" },
+    "x__": { "tape1": { "write": "x", "direction": "L" }, "tape2": { "write": "_", "direction": "S" }, "tape3": { "write": "_", "direction": "S" }, "transition": "q4" }
+  },
+  "q4": {
+    "x__": { "tape1": { "write": "x", "direction": "L" }, "tape2": { "write": "_", "direction": "S" }, "tape3": { "write": "_", "direction": "S" }, "transition": "q4" },
+    "1__": { "tape1": { "write": "1", "direction": "L" }, "tape2": { "write": "_", "direction": "S" }, "tape3": { "write": "_", "direction": "S" }, "transition": "q4" },
+    "0__": { "tape1": { "write": "0", "direction": "L" }, "tape2": { "write": "_", "direction": "S" }, "tape3": { "write": "_", "direction": "S" }, "transition": "q4" },
+    "___": { "tape1": { "write": "_", "direction": "R" }, "tape2": { "write": "_", "direction": "R" }, "tape3": { "write": "_", "direction": "R" }, "transition": "q5" }
+  },
+  "q5": {
+    "00_": { "tape1": { "write": "0", "direction": "S" }, "tape2": { "write": "0", "direction": "R" }, "tape3": { "write": "0", "direction": "R" }, "transition": "q5" },
+    "0__": { "tape1": { "write": "0", "direction": "R" }, "tape2": { "write": "_", "direction": "L" }, "tape3": { "write": "_", "direction": "S" }, "transition": "q6" },
+    "1__": { "tape1": { "write": "1", "direction": "R" }, "tape2": { "write": "_", "direction": "S" }, "tape3": { "write": "_", "direction": "L" }, "transition": "q1" }
+  },
+  "q6": {
+    "00_": { "tape1": { "write": "0", "direction": "S" }, "tape2": { "write": "0", "direction": "L" }, "tape3": { "write": "_", "direction": "S" }, "transition": "q6" },
+    "0__": { "tape1": { "write": "0", "direction": "S" }, "tape2": { "write": "_", "direction": "R" }, "tape3": { "write": "_", "direction": "S" }, "transition": "q5" },
+    "10_": { "tape1": { "write": "1", "direction": "S" }, "tape2": { "write": "_", "direction": "L" }, "tape3": { "write": "_", "direction": "S" }, "transition": "q6" },
+    "1__": { "tape1": { "write": "1", "direction": "S" }, "tape2": { "write": "_", "direction": "R" }, "tape3": { "write": "_", "direction": "L" }, "transition": "q7" }
+  },
+  "q7": {
+    "1_0": { "tape1": { "write": "1", "direction": "S" }, "tape2": { "write": "_", "direction": "S" }, "tape3": { "write": "0", "direction": "L" }, "transition": "q7" },
+    "1__": { "tape1": { "write": "1", "direction": "R" }, "tape2": { "write": "_", "direction": "S" }, "tape3": { "write": "_", "direction": "S" }, "transition": "q1" }
+  },
+  "qf": {}
+}
